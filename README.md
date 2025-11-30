@@ -191,6 +191,13 @@ RP2040 chip according to how it is connected up on the Blok.
 [boardsource-blok]: https://github.com/rp-rs/rp-hal-boards/tree/main/boards/boardsource-blok
 [Boardsource]: https://boardsource.xyz/
 
+### [nologo pro micro rp2040] - Board support for the [Nologo_Pro_Micro_rp2040]
+
+
+[nologo pro micro rp2040]: https://wiki.nologo.tech/product/raspberrypie/RP2040/RP2040ProMicro.html
+[Nologo_Pro_Micro_rp2040]: https://github.com/rp-rs/rp-hal-boards/tree/main/boards/nologo-pro-micro-rp2040
+
+
 ### [pimoroni_badger2040] - Board Support for the [Pimoroni Badger2040]
 
 You should include this crate if you are writing code that you want to run on
