@@ -1,4 +1,4 @@
-//! Blinks the LED on a VCC-GND Studio YD-RP2040 board
+//! Blinks the LED on a Nologo-Pro-Micro-RP2040 board
 //!
 //! This will blink on-board LED.
 #![no_std]

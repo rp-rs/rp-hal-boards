@@ -23,8 +23,7 @@ embedded-hal.workspace = true
 nb.workspace = true
 panic-halt.workspace = true
 pio.workspace = true
-smart-leds.workspace = true
-ws2812-pio.workspace = true
+defmt.workspace = true
 
 [features]
 # This is the set of features we enable by default
