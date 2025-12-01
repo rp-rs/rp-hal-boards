@@ -506,7 +506,7 @@ hal::bsp_pins!(
     /// | `SPI0 SCK`   | [crate::Gp18Spi0Sck]        |
     /// | `UART0 CTS`  | [crate::Gp18Uart0Cts]       |
     /// | `I2C1 SDA`   | [crate::Gp18I2C1Sda]        |
-    /// | `PWM0 B`     | [crate::Gp18Pwm0B]          |
+    /// | `PWM1 A`     | [crate::Gp18Pwm1A]          |
     /// | `PIO0`       | [crate::Gp18Pio0]           |
     /// | `PIO1`       | [crate::Gp18Pio1]           |
     Gpio18 {
@@ -519,7 +519,7 @@ hal::bsp_pins!(
             /// I2C Function alias for pin [crate::Pins::gpio18].
             FunctionI2C, PullUp: Gp18I2C1Sda,
             /// PWM Function alias for pin [crate::Pins::gpio18].
-            FunctionPwm, PullNone: Gp18Pwm0B,
+            FunctionPwm, PullNone: Gp18Pwm1A,
             /// PIO0 Function alias for pin [crate::Pins::gpio18].
             FunctionPio0, PullNone: Gp18Pio0,
             /// PIO1 Function alias for pin [crate::Pins::gpio18].

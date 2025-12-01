@@ -5,7 +5,6 @@
 #![no_main]
 
 use embedded_hal::digital::OutputPin;
-use panic_halt as _;
 use nologo_pro_micro_rp2040::entry;
 use nologo_pro_micro_rp2040::{
     hal::{
@@ -16,6 +15,7 @@ use nologo_pro_micro_rp2040::{
     },
     Pins, XOSC_CRYSTAL_FREQ,
 };
+use panic_halt as _;
 
 #[entry]
 fn main() -> ! {
