@@ -191,6 +191,19 @@ RP2040 chip according to how it is connected up on the Blok.
 [boardsource-blok]: https://github.com/rp-rs/rp-hal-boards/tree/main/boards/boardsource-blok
 [Boardsource]: https://boardsource.xyz/
 
+### [nologo pro micro rp2040] - Board support for the [Nologo_Pro_Micro_rp2040]
+
+You should include this crate if you are writing code that you want to run on
+a [nologo pro micro rp2040] - a PCB for the RP2040 chip with USB-C port,  built-in red LED on GPIO17.
+It has 2 version: 4MB flash and 16MB flash.
+
+This crate includes the [rp2040-hal], but also configures each pin of the
+RP2040 chip according to how it is connected up on the Nologo-Pro-Micro-RP2040.
+
+[nologo pro micro rp2040]: https://wiki.nologo.tech/product/raspberrypie/RP2040/RP2040ProMicro.html
+[Nologo_Pro_Micro_rp2040]: https://github.com/rp-rs/rp-hal-boards/tree/main/boards/nologo-pro-micro-rp2040
+
+
 ### [pimoroni_badger2040] - Board Support for the [Pimoroni Badger2040]
 
 You should include this crate if you are writing code that you want to run on
