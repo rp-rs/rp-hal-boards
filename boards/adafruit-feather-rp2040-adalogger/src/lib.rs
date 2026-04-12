@@ -47,7 +47,7 @@ hal::bsp_pins!(
     Gpio10 { name: d10 },
     Gpio11 { name: d11 },
     Gpio12 { name: d12 },
-    Gpio13 { name: d13 },
+    Gpio13 { name: led },
     Gpio14 {
         name: sck,
         aliases: { FunctionSpi, PullNone: Sclk }
