@@ -45,8 +45,7 @@ fn main() -> ! {
         sio.gpio_bank0,
         &mut pac.RESETS,
     );
-    // Pin 13 both powers the onboard red LED and serves as a normal digital IO pin 
-    let mut led_pin = pins.d13.into_push_pull_output();
+    let mut led_pin = pins.led.into_push_pull_output();
 
     loop {
         led_pin.set_high().unwrap();
